@@ -15,7 +15,7 @@ Bridging engineering physics, numerical simulation and artificial intelligence t
 
 I am a computational mechanical engineer with experience in advanced numerical modelling, engineering design, scientific computing and machine learning.
 
-I have doctorate in Mechanical Engineering, focusing on high-fidelity CFD and physics-informed neural surrogates for floating offshore wind turbines.
+I have a doctorate in Mechanical Engineering, focusing on high-fidelity CFD and physics-informed neural surrogates for floating offshore wind turbines.
 
 Alongside my research experience, I bring practical industrial engineering expertise in mechanical systems, offshore energy, maintenance and reliability engineering, and engineering project execution.
 
